@@ -39,8 +39,8 @@
         </div>
       </div>
       <div class="kolase">
-        <img class="satu" src="images/suasana-bar.jpg" alt="Mesin espresso dan grinder di meja bar">
-        <img class="dua" src="images/espresso-tuang.jpg" alt="Espresso mengalir ke cangkir">
+        <img class="satu" src="images./suasana-bar.jpg" alt="Mesin espresso dan grinder di meja bar">
+        <img class="dua" src="images./espresso-tuang.jpg" alt="Espresso mengalir ke cangkir">
       </div>
     </section>
 
